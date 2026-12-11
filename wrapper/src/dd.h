@@ -1,4 +1,4 @@
-/* Our own DirectDraw for Toto Sapore e la magica storia delle pizze (Artematica, 2003): 2D only, shared types.
+/* Our own DirectDraw for Totò Sapore e la magica storia della pizza (Artematica, 2003): 2D only, shared types.
    The game uses IDirectDraw4 and IDirectDrawSurface4 (served by the version 7 vtables: the same methods, 7 only
    adds some at the end); versions 1-3 for its DirectX check. */
 #pragma once

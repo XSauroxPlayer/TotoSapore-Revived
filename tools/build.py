@@ -1,4 +1,4 @@
-"""Builds the playable game folder straight from the original CD (Toto Sapore e la magica storia delle pizze,
+"""Builds the playable game folder straight from the original CD (Totò Sapore e la magica storia della pizza,
 Artematica 2003): no installer, no mounting, nothing written to Windows.
 
     python tools/build.py [--disc DISC] [--out game] [--force]
