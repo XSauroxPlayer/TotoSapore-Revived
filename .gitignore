@@ -1,0 +1,9 @@
+# the game and everything made from it: never in the repository
+*.iso
+*.zip
+game/
+dist/
+decomp/
+scratch/
+wrapper/build/
+logs/
